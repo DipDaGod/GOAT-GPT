@@ -141,12 +141,12 @@ def compute_stat(matches, stat_key: str):
 
     if spec["type"] == "sum":
         value, used = _sum_field(matches, spec["field"])
-        value = value if used > 0 or total == 0 else value
-        # sum of empty list is 0, which is a real, correct answer
-        # ("0 goals in these matches") as long as at least one match
-        # was actually considered — distinguish "no matches" from
-        # "matches with all-null field" below.
-        if total > 0 and used == 0:
+        # sum([]) == 0, which would be a fake answer here: it's
+        # indistinguishable from a real "0 goals in these matches".
+        # used == 0 covers BOTH cases that actually mean "no data" —
+        # zero matches were considered at all, or the field was
+        # missing from every one of the matches that were.
+        if used == 0:
             value = None
 
     elif spec["type"] == "average":
@@ -157,9 +157,13 @@ def compute_stat(matches, stat_key: str):
 
     elif spec["type"] == "count_true":
         value, used = _count_true(matches, spec["field"])
+        if used == 0:
+            value = None
 
     elif spec["type"] == "count_value":
         value, used = _count_value(matches, spec["field"], spec["value"])
+        if used == 0:
+            value = None
 
     elif spec["type"] == "ratio":
         value, used = _ratio(

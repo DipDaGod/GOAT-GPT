@@ -1,0 +1,10174 @@
+[
+  {
+    "text": "leo messi's history against granada",
+    "tokens": [
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "history",
+      "against",
+      "granada"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me cr7 vs lionel messi in 2010-2011",
+    "tokens": [
+      "give",
+      "me",
+      "cr7",
+      "vs",
+      "lionel",
+      "messi",
+      "in",
+      "2010",
+      "2011"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "compare lionel messi and cristiano goals with his right foot",
+    "tokens": [
+      "compare",
+      "lionel",
+      "messi",
+      "and",
+      "cristiano",
+      "goals",
+      "with",
+      "his",
+      "right",
+      "foot"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how productive was lionel messi in 2002-03",
+    "tokens": [
+      "how",
+      "productive",
+      "was",
+      "lionel",
+      "messi",
+      "in",
+      "2002",
+      "03"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how many xg does messi have in the champions league qualifiers round of 32",
+    "tokens": [
+      "how",
+      "many",
+      "xg",
+      "does",
+      "messi",
+      "have",
+      "in",
+      "the",
+      "champions",
+      "league",
+      "qualifiers",
+      "round",
+      "of",
+      "32"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "lionel messi and cristiano ronaldo, who's got more expected assists",
+    "tokens": [
+      "lionel",
+      "messi",
+      "and",
+      "cristiano",
+      "ronaldo",
+      "who",
+      "'",
+      "s",
+      "got",
+      "more",
+      "expected",
+      "assists"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "show leo's matches from the 2006-2007 season in international friendly",
+    "tokens": [
+      "show",
+      "leo",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "the",
+      "2006",
+      "2007",
+      "season",
+      "in",
+      "international",
+      "friendly"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "recap cr7's last last five games",
+    "tokens": [
+      "recap",
+      "cr7",
+      "'",
+      "s",
+      "last",
+      "last",
+      "five",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "cr7 versus leo head to head",
+    "tokens": [
+      "cr7",
+      "versus",
+      "leo",
+      "head",
+      "to",
+      "head"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what's leo messi's free kick goals in the sf",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "free",
+      "kick",
+      "goals",
+      "in",
+      "the",
+      "sf"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "who's better, cr7 or messi",
+    "tokens": [
+      "who",
+      "'",
+      "s",
+      "better",
+      "cr7",
+      "or",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "who's the better shot conversion rate scorer, cr7 or lionel messi",
+    "tokens": [
+      "who",
+      "'",
+      "s",
+      "the",
+      "better",
+      "shot",
+      "conversion",
+      "rate",
+      "scorer",
+      "cr7",
+      "or",
+      "lionel",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "cristiano ronaldo motm awards in acl",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "motm",
+      "awards",
+      "in",
+      "acl"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how about cr7",
+    "tokens": [
+      "how",
+      "about",
+      "cr7"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "compare cristiano ronaldo and messi shot conversion",
+    "tokens": [
+      "compare",
+      "cristiano",
+      "ronaldo",
+      "and",
+      "messi",
+      "shot",
+      "conversion"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "recent form for lionel messi, last 3 matches",
+    "tokens": [
+      "recent",
+      "form",
+      "for",
+      "lionel",
+      "messi",
+      "last",
+      "3",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "ronaldo or messi, who has better dribbles",
+    "tokens": [
+      "ronaldo",
+      "or",
+      "messi",
+      "who",
+      "has",
+      "better",
+      "dribbles"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "show cristiano ronaldo's last 20 matches in the ro32",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "last",
+      "20",
+      "matches",
+      "in",
+      "the",
+      "ro32"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "leo messi's form against vancouver",
+    "tokens": [
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "form",
+      "against",
+      "vancouver"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what's lionel messi done in the supercopa third-place play-off",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "lionel",
+      "messi",
+      "done",
+      "in",
+      "the",
+      "supercopa",
+      "third",
+      "place",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "show cristiano's numbers for 04-05",
+    "tokens": [
+      "show",
+      "cristiano",
+      "'",
+      "s",
+      "numbers",
+      "for",
+      "04",
+      "05"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "i want to know leo's shots",
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "know",
+      "leo",
+      "'",
+      "s",
+      "shots"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "compare leo messi to cristiano ronaldo",
+    "tokens": [
+      "compare",
+      "leo",
+      "messi",
+      "to",
+      "cristiano",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "lionel messi's free kicks in the mls cup third place playoff",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "free",
+      "kicks",
+      "in",
+      "the",
+      "mls",
+      "cup",
+      "third",
+      "place",
+      "playoff"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show every match messi played against real",
+    "tokens": [
+      "show",
+      "every",
+      "match",
+      "messi",
+      "played",
+      "against",
+      "real"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "can you tell me leo's expected assists",
+    "tokens": [
+      "can",
+      "you",
+      "tell",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "expected",
+      "assists"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show me cristiano ronaldo's total assists against kashima antlers",
+    "tokens": [
+      "show",
+      "me",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "total",
+      "assists",
+      "against",
+      "kashima",
+      "antlers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "last 20 matches for cr7 against juve",
+    "tokens": [
+      "last",
+      "20",
+      "matches",
+      "for",
+      "cr7",
+      "against",
+      "juve"
+    ],
+    "tags": [
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how many shots on target has cristiano scored",
+    "tokens": [
+      "how",
+      "many",
+      "shots",
+      "on",
+      "target",
+      "has",
+      "cristiano",
+      "scored"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show cristiano's matches from the 2016-17 season in euros",
+    "tokens": [
+      "show",
+      "cristiano",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "the",
+      "2016",
+      "17",
+      "season",
+      "in",
+      "euros"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what were ronaldo's last 20 games",
+    "tokens": [
+      "what",
+      "were",
+      "ronaldo",
+      "'",
+      "s",
+      "last",
+      "20",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "messi vs ronaldo inside the box goals in wc qualifiers",
+    "tokens": [
+      "messi",
+      "vs",
+      "ronaldo",
+      "inside",
+      "the",
+      "box",
+      "goals",
+      "in",
+      "wc",
+      "qualifiers"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what about messi instead",
+    "tokens": [
+      "what",
+      "about",
+      "messi",
+      "instead"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what was lionel messi like in 2018-2019",
+    "tokens": [
+      "what",
+      "was",
+      "lionel",
+      "messi",
+      "like",
+      "in",
+      "2018",
+      "2019"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano's headed goals against spurs",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "headed",
+      "goals",
+      "against",
+      "spurs"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what games has cr7 played against real",
+    "tokens": [
+      "what",
+      "games",
+      "has",
+      "cr7",
+      "played",
+      "against",
+      "real"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "give me cristiano ronaldo's draws count",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "draws",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "i want to know cristiano ronaldo's goals per game",
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "know",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "game"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "messi's history against lokomotiv moscow",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "history",
+      "against",
+      "lokomotiv",
+      "moscow"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "cristiano ronaldo's club world cup stats against dinamo bucharest",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "club",
+      "world",
+      "cup",
+      "stats",
+      "against",
+      "dinamo",
+      "bucharest"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "matches lionel messi played in laliga at away",
+    "tokens": [
+      "matches",
+      "lionel",
+      "messi",
+      "played",
+      "in",
+      "laliga",
+      "at",
+      "away"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "show cr7's shot conversion vs vancouver",
+    "tokens": [
+      "show",
+      "cr7",
+      "'",
+      "s",
+      "shot",
+      "conversion",
+      "vs",
+      "vancouver"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how good is cr7's appearances",
+    "tokens": [
+      "how",
+      "good",
+      "is",
+      "cr7",
+      "'",
+      "s",
+      "appearances"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "recap lionel messi's last 10 games",
+    "tokens": [
+      "recap",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "10",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "who has more goals with his left foot, cristiano ronaldo or leo",
+    "tokens": [
+      "who",
+      "has",
+      "more",
+      "goals",
+      "with",
+      "his",
+      "left",
+      "foot",
+      "cristiano",
+      "ronaldo",
+      "or",
+      "leo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "list every match cristiano played in the round of 32",
+    "tokens": [
+      "list",
+      "every",
+      "match",
+      "cristiano",
+      "played",
+      "in",
+      "the",
+      "round",
+      "of",
+      "32"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how does leo messi perform against juve",
+    "tokens": [
+      "how",
+      "does",
+      "leo",
+      "messi",
+      "perform",
+      "against",
+      "juve"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me cristiano's stats in the world cup qualifier qf",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "'",
+      "s",
+      "stats",
+      "in",
+      "the",
+      "world",
+      "cup",
+      "qualifier",
+      "qf"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what games has ronaldo played against crotone",
+    "tokens": [
+      "what",
+      "games",
+      "has",
+      "ronaldo",
+      "played",
+      "against",
+      "crotone"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how many assists per 90 minutes does leo messi have in the euros round of 64",
+    "tokens": [
+      "how",
+      "many",
+      "assists",
+      "per",
+      "90",
+      "minutes",
+      "does",
+      "leo",
+      "messi",
+      "have",
+      "in",
+      "the",
+      "euros",
+      "round",
+      "of",
+      "64"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "messi's form over the last 3 matches",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "form",
+      "over",
+      "the",
+      "last",
+      "3",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "give me messi's numbers against man united",
+    "tokens": [
+      "give",
+      "me",
+      "messi",
+      "'",
+      "s",
+      "numbers",
+      "against",
+      "man",
+      "united"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me a comparison of ronaldo and leo messi",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "comparison",
+      "of",
+      "ronaldo",
+      "and",
+      "leo",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "give me cr7's xg count",
+    "tokens": [
+      "give",
+      "me",
+      "cr7",
+      "'",
+      "s",
+      "xg",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "pull cristiano's matches from 2002-2003",
+    "tokens": [
+      "pull",
+      "cristiano",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "2002",
+      "2003"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "can you list ronaldo's matches against ukraine",
+    "tokens": [
+      "can",
+      "you",
+      "list",
+      "ronaldo",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "ukraine"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "messi's 2010-2011 campaign stats",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "2010",
+      "2011",
+      "campaign",
+      "stats"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cr7's penalty goals in the world cup qualifier semifinal",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "penalty",
+      "goals",
+      "in",
+      "the",
+      "world",
+      "cup",
+      "qualifier",
+      "semifinal"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me leo messi's numbers against kashima antlers",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "numbers",
+      "against",
+      "kashima",
+      "antlers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what games has leo played against huelva",
+    "tokens": [
+      "what",
+      "games",
+      "has",
+      "leo",
+      "played",
+      "against",
+      "huelva"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "compare messi to cristiano",
+    "tokens": [
+      "compare",
+      "messi",
+      "to",
+      "cristiano"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "leo messi's right foot goals in the afc champions league qf",
+    "tokens": [
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "right",
+      "foot",
+      "goals",
+      "in",
+      "the",
+      "afc",
+      "champions",
+      "league",
+      "qf"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what was ronaldo's assists during 2016-17",
+    "tokens": [
+      "what",
+      "was",
+      "ronaldo",
+      "'",
+      "s",
+      "assists",
+      "during",
+      "2016",
+      "17"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano's most recent 20 matches",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "most",
+      "recent",
+      "20",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "messi or ronaldo, who has better penalty goals",
+    "tokens": [
+      "messi",
+      "or",
+      "ronaldo",
+      "who",
+      "has",
+      "better",
+      "penalty",
+      "goals"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "can you show me cr7's euro stats",
+    "tokens": [
+      "can",
+      "you",
+      "show",
+      "me",
+      "cr7",
+      "'",
+      "s",
+      "euro",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "cristiano's key passes against atletico madrid",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "key",
+      "passes",
+      "against",
+      "atletico",
+      "madrid"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how many goals outside the box has cristiano ronaldo scored against real zaragoza",
+    "tokens": [
+      "how",
+      "many",
+      "goals",
+      "outside",
+      "the",
+      "box",
+      "has",
+      "cristiano",
+      "ronaldo",
+      "scored",
+      "against",
+      "real",
+      "zaragoza"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "ronaldo's goals in 2026-27",
+    "tokens": [
+      "ronaldo",
+      "'",
+      "s",
+      "goals",
+      "in",
+      "2026",
+      "27"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how many goals per game does lionel messi have in fa cup",
+    "tokens": [
+      "how",
+      "many",
+      "goals",
+      "per",
+      "game",
+      "does",
+      "lionel",
+      "messi",
+      "have",
+      "in",
+      "fa",
+      "cup"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "who has more games, leo messi or cristiano ronaldo",
+    "tokens": [
+      "who",
+      "has",
+      "more",
+      "games",
+      "leo",
+      "messi",
+      "or",
+      "cristiano",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "show lionel messi's past last five games",
+    "tokens": [
+      "show",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "past",
+      "last",
+      "five",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "show me lionel messi's premier league stats",
+    "tokens": [
+      "show",
+      "me",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "premier",
+      "league",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "show me ronaldo's record vs inter",
+    "tokens": [
+      "show",
+      "me",
+      "ronaldo",
+      "'",
+      "s",
+      "record",
+      "vs",
+      "inter"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "cr7's last last five games in euro",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "last",
+      "last",
+      "five",
+      "games",
+      "in",
+      "euro"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "i want to know leo messi's wins",
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "know",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "wins"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what are cristiano's last last three results",
+    "tokens": [
+      "what",
+      "are",
+      "cristiano",
+      "'",
+      "s",
+      "last",
+      "last",
+      "three",
+      "results"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what did messi do in his last 5 games",
+    "tokens": [
+      "what",
+      "did",
+      "messi",
+      "do",
+      "in",
+      "his",
+      "last",
+      "5",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "lionel messi's 2014-2015 matches",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "2014",
+      "2015",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how did lionel messi and cr7 compare in 2006-2007",
+    "tokens": [
+      "how",
+      "did",
+      "lionel",
+      "messi",
+      "and",
+      "cr7",
+      "compare",
+      "in",
+      "2006",
+      "2007"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how many minutes played has cr7 scored",
+    "tokens": [
+      "how",
+      "many",
+      "minutes",
+      "played",
+      "has",
+      "cr7",
+      "scored"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me messi's stats in the saudi pro league play off",
+    "tokens": [
+      "give",
+      "me",
+      "messi",
+      "'",
+      "s",
+      "stats",
+      "in",
+      "the",
+      "saudi",
+      "pro",
+      "league",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "who's better, cristiano or leo",
+    "tokens": [
+      "who",
+      "'",
+      "s",
+      "better",
+      "cristiano",
+      "or",
+      "leo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what was leo messi's average rating during 2026-27",
+    "tokens": [
+      "what",
+      "was",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "average",
+      "rating",
+      "during",
+      "2026",
+      "27"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano ronaldo goals total",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "goals",
+      "total"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "B-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what's ronaldo's minutes like in cl",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "'",
+      "s",
+      "minutes",
+      "like",
+      "in",
+      "cl"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how does leo messi compare to cristiano",
+    "tokens": [
+      "how",
+      "does",
+      "leo",
+      "messi",
+      "compare",
+      "to",
+      "cristiano"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what was lionel messi's goals inside the box during 2012-2013",
+    "tokens": [
+      "what",
+      "was",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "goals",
+      "inside",
+      "the",
+      "box",
+      "during",
+      "2012",
+      "2013"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what's the goals number for leo in the semifinal",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "the",
+      "goals",
+      "number",
+      "for",
+      "leo",
+      "in",
+      "the",
+      "semifinal"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me leo's champions league numbers",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "champions",
+      "league",
+      "numbers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how productive was cristiano ronaldo in 2002-2003",
+    "tokens": [
+      "how",
+      "productive",
+      "was",
+      "cristiano",
+      "ronaldo",
+      "in",
+      "2002",
+      "2003"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what about average rating in 06-07",
+    "tokens": [
+      "what",
+      "about",
+      "average",
+      "rating",
+      "in",
+      "06",
+      "07"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how many hattricks does messi have against parma",
+    "tokens": [
+      "how",
+      "many",
+      "hattricks",
+      "does",
+      "messi",
+      "have",
+      "against",
+      "parma"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "cristiano ronaldo against juve, what's the record",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "against",
+      "juve",
+      "what",
+      "'",
+      "s",
+      "the",
+      "record"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-OPPONENT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what did cr7 do in his last last five games",
+    "tokens": [
+      "what",
+      "did",
+      "cr7",
+      "do",
+      "in",
+      "his",
+      "last",
+      "last",
+      "five",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "show ronaldo's matches from the 2022-23 season in wc",
+    "tokens": [
+      "show",
+      "ronaldo",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "the",
+      "2022",
+      "23",
+      "season",
+      "in",
+      "wc"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "messi's form against newcastle united",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "form",
+      "against",
+      "newcastle",
+      "united"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what's the minutes number for leo in the play off",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "the",
+      "minutes",
+      "number",
+      "for",
+      "leo",
+      "in",
+      "the",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what's leo's goals per 90 minutes against spurs in the third place playoff",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "leo",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "90",
+      "minutes",
+      "against",
+      "spurs",
+      "in",
+      "the",
+      "third",
+      "place",
+      "playoff"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "cr7's international friendly shot conversion",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "international",
+      "friendly",
+      "shot",
+      "conversion"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "give me ronaldo's goals per game count",
+    "tokens": [
+      "give",
+      "me",
+      "ronaldo",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "game",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show me leo messi's 2014-2015 performance",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "2014",
+      "2015",
+      "performance"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "show leo messi's last 10 matches in the play off",
+    "tokens": [
+      "show",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "10",
+      "matches",
+      "in",
+      "the",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "show me the last 5 games lionel messi played",
+    "tokens": [
+      "show",
+      "me",
+      "the",
+      "last",
+      "5",
+      "games",
+      "lionel",
+      "messi",
+      "played"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what's cr7 like against fiorentina",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "cr7",
+      "like",
+      "against",
+      "fiorentina"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "can you break down ronaldo's 2002-2003 season",
+    "tokens": [
+      "can",
+      "you",
+      "break",
+      "down",
+      "ronaldo",
+      "'",
+      "s",
+      "2002",
+      "2003",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how many penalties in friendly for cristiano ronaldo",
+    "tokens": [
+      "how",
+      "many",
+      "penalties",
+      "in",
+      "friendly",
+      "for",
+      "cristiano",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "show lionel messi's matches from the 2022-2023 season in nations league",
+    "tokens": [
+      "show",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "the",
+      "2022",
+      "2023",
+      "season",
+      "in",
+      "nations",
+      "league"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what were lionel messi's last 5 games",
+    "tokens": [
+      "what",
+      "were",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "5",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "lionel messi in the cwc, how's he done",
+    "tokens": [
+      "lionel",
+      "messi",
+      "in",
+      "the",
+      "cwc",
+      "how",
+      "'",
+      "s",
+      "he",
+      "done"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what's the penalty goals",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "the",
+      "penalty",
+      "goals"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "put cristiano and leo side by side in all assists",
+    "tokens": [
+      "put",
+      "cristiano",
+      "and",
+      "leo",
+      "side",
+      "by",
+      "side",
+      "in",
+      "all",
+      "assists"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "messi compared to ronaldo in ligue 1",
+    "tokens": [
+      "messi",
+      "compared",
+      "to",
+      "ronaldo",
+      "in",
+      "ligue",
+      "1"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how has cr7 done against nacional da madeira",
+    "tokens": [
+      "how",
+      "has",
+      "cr7",
+      "done",
+      "against",
+      "nacional",
+      "da",
+      "madeira"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me messi vs ronaldo in 2020-21",
+    "tokens": [
+      "give",
+      "me",
+      "messi",
+      "vs",
+      "ronaldo",
+      "in",
+      "2020",
+      "21"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "i want to know cristiano ronaldo's shot conversion rate",
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "know",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "shot",
+      "conversion",
+      "rate"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how many outside the box goals has lionel messi scored",
+    "tokens": [
+      "how",
+      "many",
+      "outside",
+      "the",
+      "box",
+      "goals",
+      "has",
+      "lionel",
+      "messi",
+      "scored"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show me lionel messi's matches against nacional da madeira",
+    "tokens": [
+      "show",
+      "me",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "nacional",
+      "da",
+      "madeira"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how many goals per match does leo messi have in ucl",
+    "tokens": [
+      "how",
+      "many",
+      "goals",
+      "per",
+      "match",
+      "does",
+      "leo",
+      "messi",
+      "have",
+      "in",
+      "ucl"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "last last three matches for cristiano ronaldo against algeria",
+    "tokens": [
+      "last",
+      "last",
+      "three",
+      "matches",
+      "for",
+      "cristiano",
+      "ronaldo",
+      "against",
+      "algeria"
+    ],
+    "tags": [
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "hey what's cristiano ronaldo's goals per match",
+    "tokens": [
+      "hey",
+      "what",
+      "'",
+      "s",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "match"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me a summary of cr7's 2022-23",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "cr7",
+      "'",
+      "s",
+      "2022",
+      "23"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "show messi's numbers for 2016-17",
+    "tokens": [
+      "show",
+      "messi",
+      "'",
+      "s",
+      "numbers",
+      "for",
+      "2016",
+      "17"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how was cristiano's 2016-2017 season",
+    "tokens": [
+      "how",
+      "was",
+      "cristiano",
+      "'",
+      "s",
+      "2016",
+      "2017",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "and draws",
+    "tokens": [
+      "and",
+      "draws"
+    ],
+    "tags": [
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how many man of the match awards in total for cristiano ronaldo",
+    "tokens": [
+      "how",
+      "many",
+      "man",
+      "of",
+      "the",
+      "match",
+      "awards",
+      "in",
+      "total",
+      "for",
+      "cristiano",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me cristiano's expected assists count",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "'",
+      "s",
+      "expected",
+      "assists",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what was ronaldo's penalty goals during 08-09",
+    "tokens": [
+      "what",
+      "was",
+      "ronaldo",
+      "'",
+      "s",
+      "penalty",
+      "goals",
+      "during",
+      "08",
+      "09"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "give me leo messi's numbers against lokomotiv moscow",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "numbers",
+      "against",
+      "lokomotiv",
+      "moscow"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "messi's form over the last last three matches",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "form",
+      "over",
+      "the",
+      "last",
+      "last",
+      "three",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "show me cr7's mls stats",
+    "tokens": [
+      "show",
+      "me",
+      "cr7",
+      "'",
+      "s",
+      "mls",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "give me a summary of messi in euro",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "messi",
+      "in",
+      "euro"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "messi's form in 2012-13",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "form",
+      "in",
+      "2012",
+      "13"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "show me lionel messi versus ronaldo",
+    "tokens": [
+      "show",
+      "me",
+      "lionel",
+      "messi",
+      "versus",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "give me cristiano ronaldo vs lionel messi in 2026-2027",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "ronaldo",
+      "vs",
+      "lionel",
+      "messi",
+      "in",
+      "2026",
+      "2027"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "leo messi's most recent 20 matches",
+    "tokens": [
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "most",
+      "recent",
+      "20",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how does leo messi do in saudi pro league",
+    "tokens": [
+      "how",
+      "does",
+      "leo",
+      "messi",
+      "do",
+      "in",
+      "saudi",
+      "pro",
+      "league"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "give me a summary of leo messi's 26-27",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "26",
+      "27"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "lionel messi's rating for the 24-25 season",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "rating",
+      "for",
+      "the",
+      "24",
+      "25",
+      "season"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano's numbers versus real madrid cf",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "numbers",
+      "versus",
+      "real",
+      "madrid",
+      "cf"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "can you show me ronaldo's champions league qualifiers stats",
+    "tokens": [
+      "can",
+      "you",
+      "show",
+      "me",
+      "ronaldo",
+      "'",
+      "s",
+      "champions",
+      "league",
+      "qualifiers",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "messi's free kicks against santos",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "free",
+      "kicks",
+      "against",
+      "santos"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "show me leo's matches against al-ittihad",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "al",
+      "ittihad"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what about goals per match in 2006-07",
+    "tokens": [
+      "what",
+      "about",
+      "goals",
+      "per",
+      "match",
+      "in",
+      "2006",
+      "07"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show cristiano ronaldo's numbers for 02-03",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "numbers",
+      "for",
+      "02",
+      "03"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how many headed goals does cristiano ronaldo have in la liga",
+    "tokens": [
+      "how",
+      "many",
+      "headed",
+      "goals",
+      "does",
+      "cristiano",
+      "ronaldo",
+      "have",
+      "in",
+      "la",
+      "liga"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "show me leo's matches against algeria",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "algeria"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "cr7's 04-05 stats",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "04",
+      "05",
+      "stats"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "lionel messi's 06-07 campaign stats",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "06",
+      "07",
+      "campaign",
+      "stats"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "leo's most recent 10 matches",
+    "tokens": [
+      "leo",
+      "'",
+      "s",
+      "most",
+      "recent",
+      "10",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "give me cr7's record vs montpellier",
+    "tokens": [
+      "give",
+      "me",
+      "cr7",
+      "'",
+      "s",
+      "record",
+      "vs",
+      "montpellier"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me a summary of leo messi in uel",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "leo",
+      "messi",
+      "in",
+      "uel"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what did ronaldo do in his last 10 games",
+    "tokens": [
+      "what",
+      "did",
+      "ronaldo",
+      "do",
+      "in",
+      "his",
+      "last",
+      "10",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how well does cristiano ronaldo play against al-hazem",
+    "tokens": [
+      "how",
+      "well",
+      "does",
+      "cristiano",
+      "ronaldo",
+      "play",
+      "against",
+      "al",
+      "hazem"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "cristiano ronaldo against dinamo bucharest, what's the record",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "against",
+      "dinamo",
+      "bucharest",
+      "what",
+      "'",
+      "s",
+      "the",
+      "record"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "i want to know cristiano ronaldo's outside the box goals",
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "know",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "outside",
+      "the",
+      "box",
+      "goals"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what games did lionel messi play in cwc in 16-17",
+    "tokens": [
+      "what",
+      "games",
+      "did",
+      "lionel",
+      "messi",
+      "play",
+      "in",
+      "cwc",
+      "in",
+      "16",
+      "17"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "show cristiano ronaldo's numbers for 2016-17",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "numbers",
+      "for",
+      "2016",
+      "17"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what is lionel messi's xg in nations league in the quarterfinal",
+    "tokens": [
+      "what",
+      "is",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "xg",
+      "in",
+      "nations",
+      "league",
+      "in",
+      "the",
+      "quarterfinal"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how productive was ronaldo in 2004-05",
+    "tokens": [
+      "how",
+      "productive",
+      "was",
+      "ronaldo",
+      "in",
+      "2004",
+      "05"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano ronaldo's world cup playoff record",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "world",
+      "cup",
+      "playoff",
+      "record"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "show lionel messi's matches",
+    "tokens": [
+      "show",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what's messi's hat tricks in the final",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "messi",
+      "'",
+      "s",
+      "hat",
+      "tricks",
+      "in",
+      "the",
+      "final"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "can you show leo's matches in 2010-2011",
+    "tokens": [
+      "can",
+      "you",
+      "show",
+      "leo",
+      "'",
+      "s",
+      "matches",
+      "in",
+      "2010",
+      "2011"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "show me lionel messi's euros stats",
+    "tokens": [
+      "show",
+      "me",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "euros",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "leo's coppa italia man of the match awards",
+    "tokens": [
+      "leo",
+      "'",
+      "s",
+      "coppa",
+      "italia",
+      "man",
+      "of",
+      "the",
+      "match",
+      "awards"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "list every match messi played in the qf",
+    "tokens": [
+      "list",
+      "every",
+      "match",
+      "messi",
+      "played",
+      "in",
+      "the",
+      "qf"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "give me ronaldo's missed penalties for europa league",
+    "tokens": [
+      "give",
+      "me",
+      "ronaldo",
+      "'",
+      "s",
+      "missed",
+      "penalties",
+      "for",
+      "europa",
+      "league"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "who's the better hat tricks scorer, ronaldo or leo messi",
+    "tokens": [
+      "who",
+      "'",
+      "s",
+      "the",
+      "better",
+      "hat",
+      "tricks",
+      "scorer",
+      "ronaldo",
+      "or",
+      "leo",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how about lionel messi",
+    "tokens": [
+      "how",
+      "about",
+      "lionel",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "leo or cr7, who has better penalties missed",
+    "tokens": [
+      "leo",
+      "or",
+      "cr7",
+      "who",
+      "has",
+      "better",
+      "penalties",
+      "missed"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "leo and ronaldo, who's got more assists per 90 minutes",
+    "tokens": [
+      "leo",
+      "and",
+      "ronaldo",
+      "who",
+      "'",
+      "s",
+      "got",
+      "more",
+      "assists",
+      "per",
+      "90",
+      "minutes"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "leo messi last last ten games against man city",
+    "tokens": [
+      "leo",
+      "messi",
+      "last",
+      "last",
+      "ten",
+      "games",
+      "against",
+      "man",
+      "city"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what's lionel messi's assists like in world cup",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "assists",
+      "like",
+      "in",
+      "world",
+      "cup"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how has ronaldo done against al-najma",
+    "tokens": [
+      "how",
+      "has",
+      "ronaldo",
+      "done",
+      "against",
+      "al",
+      "najma"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "show leo's matches from the 20-21 season in champions league",
+    "tokens": [
+      "show",
+      "leo",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "the",
+      "20",
+      "21",
+      "season",
+      "in",
+      "champions",
+      "league"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how many losses does messi have against leiria",
+    "tokens": [
+      "how",
+      "many",
+      "losses",
+      "does",
+      "messi",
+      "have",
+      "against",
+      "leiria"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what's cristiano's free kicks against al duhail in the round of 64",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "cristiano",
+      "'",
+      "s",
+      "free",
+      "kicks",
+      "against",
+      "al",
+      "duhail",
+      "in",
+      "the",
+      "round",
+      "of",
+      "64"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how was messi's 2012-2013 season",
+    "tokens": [
+      "how",
+      "was",
+      "messi",
+      "'",
+      "s",
+      "2012",
+      "2013",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "give me a comparison of lionel messi and cristiano",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "comparison",
+      "of",
+      "lionel",
+      "messi",
+      "and",
+      "cristiano"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what games has leo messi played against barca",
+    "tokens": [
+      "what",
+      "games",
+      "has",
+      "leo",
+      "messi",
+      "played",
+      "against",
+      "barca"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what kind of season did cr7 have in 04-05",
+    "tokens": [
+      "what",
+      "kind",
+      "of",
+      "season",
+      "did",
+      "cr7",
+      "have",
+      "in",
+      "04",
+      "05"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano's shots on target in the international friendly",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "shots",
+      "on",
+      "target",
+      "in",
+      "the",
+      "international",
+      "friendly"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "last 3 matches for cr7 against ukraine",
+    "tokens": [
+      "last",
+      "3",
+      "matches",
+      "for",
+      "cr7",
+      "against",
+      "ukraine"
+    ],
+    "tags": [
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "show lionel messi's free kicks vs sparta prague",
+    "tokens": [
+      "show",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "free",
+      "kicks",
+      "vs",
+      "sparta",
+      "prague"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "and goals inside the box",
+    "tokens": [
+      "and",
+      "goals",
+      "inside",
+      "the",
+      "box"
+    ],
+    "tags": [
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how good is leo's goals",
+    "tokens": [
+      "how",
+      "good",
+      "is",
+      "leo",
+      "'",
+      "s",
+      "goals"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show cristiano ronaldo's numbers for 2026-27",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "numbers",
+      "for",
+      "2026",
+      "27"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what's the goals inside the box number for cristiano in the third-place play-off",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "the",
+      "goals",
+      "inside",
+      "the",
+      "box",
+      "number",
+      "for",
+      "cristiano",
+      "in",
+      "the",
+      "third",
+      "place",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me leo's last 3 matches in 2014-2015",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "last",
+      "3",
+      "matches",
+      "in",
+      "2014",
+      "2015"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what's leo's shot conversion against dinamo bucharest in the quarter final",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "leo",
+      "'",
+      "s",
+      "shot",
+      "conversion",
+      "against",
+      "dinamo",
+      "bucharest",
+      "in",
+      "the",
+      "quarter",
+      "final"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how productive was leo messi in 16-17",
+    "tokens": [
+      "how",
+      "productive",
+      "was",
+      "leo",
+      "messi",
+      "in",
+      "16",
+      "17"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how does cristiano do in international friendly",
+    "tokens": [
+      "how",
+      "does",
+      "cristiano",
+      "do",
+      "in",
+      "international",
+      "friendly"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "lionel messi and ronaldo, who's got more appearances",
+    "tokens": [
+      "lionel",
+      "messi",
+      "and",
+      "ronaldo",
+      "who",
+      "'",
+      "s",
+      "got",
+      "more",
+      "appearances"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "ronaldo's performance in ligue 1",
+    "tokens": [
+      "ronaldo",
+      "'",
+      "s",
+      "performance",
+      "in",
+      "ligue",
+      "1"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "and lionel messi",
+    "tokens": [
+      "and",
+      "lionel",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "last 20 matches for cristiano ronaldo against real madrid cf",
+    "tokens": [
+      "last",
+      "20",
+      "matches",
+      "for",
+      "cristiano",
+      "ronaldo",
+      "against",
+      "real",
+      "madrid",
+      "cf"
+    ],
+    "tags": [
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how has cr7 done against barcelona",
+    "tokens": [
+      "how",
+      "has",
+      "cr7",
+      "done",
+      "against",
+      "barcelona"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what about games",
+    "tokens": [
+      "what",
+      "about",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "compare leo and cristiano in the 2012-13 season",
+    "tokens": [
+      "compare",
+      "leo",
+      "and",
+      "cristiano",
+      "in",
+      "the",
+      "2012",
+      "13",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what are leo messi's last 10 results",
+    "tokens": [
+      "what",
+      "are",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "10",
+      "results"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how good is cr7's goals per 90 minutes",
+    "tokens": [
+      "how",
+      "good",
+      "is",
+      "cr7",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "90",
+      "minutes"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what kind of season did cristiano have in 18-19",
+    "tokens": [
+      "what",
+      "kind",
+      "of",
+      "season",
+      "did",
+      "cristiano",
+      "have",
+      "in",
+      "18",
+      "19"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what about goals outside the box",
+    "tokens": [
+      "what",
+      "about",
+      "goals",
+      "outside",
+      "the",
+      "box"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show messi's games against al-hazem in mls",
+    "tokens": [
+      "show",
+      "messi",
+      "'",
+      "s",
+      "games",
+      "against",
+      "al",
+      "hazem",
+      "in",
+      "mls"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what about in friendly",
+    "tokens": [
+      "what",
+      "about",
+      "in",
+      "friendly"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "cristiano's last last twenty games in la liga",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "last",
+      "last",
+      "twenty",
+      "games",
+      "in",
+      "la",
+      "liga"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "cr7's headed goals against chelsea",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "headed",
+      "goals",
+      "against",
+      "chelsea"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "messi's motm awards versus manu in the play off",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "motm",
+      "awards",
+      "versus",
+      "manu",
+      "in",
+      "the",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "pull messi's matches from 2012-2013",
+    "tokens": [
+      "pull",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "2012",
+      "2013"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "messi's form over the last 3 matches",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "form",
+      "over",
+      "the",
+      "last",
+      "3",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "ronaldo's form in 2002-2003",
+    "tokens": [
+      "ronaldo",
+      "'",
+      "s",
+      "form",
+      "in",
+      "2002",
+      "2003"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "show me cristiano's 2014-2015 performance",
+    "tokens": [
+      "show",
+      "me",
+      "cristiano",
+      "'",
+      "s",
+      "2014",
+      "2015",
+      "performance"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "and shots on target",
+    "tokens": [
+      "and",
+      "shots",
+      "on",
+      "target"
+    ],
+    "tags": [
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what's ronaldo's ligue 1 inside the box goals",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "'",
+      "s",
+      "ligue",
+      "1",
+      "inside",
+      "the",
+      "box",
+      "goals"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what about minutes played in 2012-13",
+    "tokens": [
+      "what",
+      "about",
+      "minutes",
+      "played",
+      "in",
+      "2012",
+      "13"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show me leo messi's matches against armenia",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "armenia"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how many shot conversion rate did lionel messi have in 2014-2015",
+    "tokens": [
+      "how",
+      "many",
+      "shot",
+      "conversion",
+      "rate",
+      "did",
+      "lionel",
+      "messi",
+      "have",
+      "in",
+      "2014",
+      "2015"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "leo vs cristiano ronaldo header goals in coppa italia",
+    "tokens": [
+      "leo",
+      "vs",
+      "cristiano",
+      "ronaldo",
+      "header",
+      "goals",
+      "in",
+      "coppa",
+      "italia"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "cristiano ronaldo's form against ferencvaros",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "form",
+      "against",
+      "ferencvaros"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what kind of season did messi have in 2026-2027",
+    "tokens": [
+      "what",
+      "kind",
+      "of",
+      "season",
+      "did",
+      "messi",
+      "have",
+      "in",
+      "2026",
+      "2027"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "matches cr7 played at home in supercopa",
+    "tokens": [
+      "matches",
+      "cr7",
+      "played",
+      "at",
+      "home",
+      "in",
+      "supercopa"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "hey what's leo messi's hat tricks",
+    "tokens": [
+      "hey",
+      "what",
+      "'",
+      "s",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "hat",
+      "tricks"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how was cristiano in the 2004-05 campaign",
+    "tokens": [
+      "how",
+      "was",
+      "cristiano",
+      "in",
+      "the",
+      "2004",
+      "05",
+      "campaign"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "messi last 10 games against al-batin",
+    "tokens": [
+      "messi",
+      "last",
+      "10",
+      "games",
+      "against",
+      "al",
+      "batin"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "leo's nations league minutes",
+    "tokens": [
+      "leo",
+      "'",
+      "s",
+      "nations",
+      "league",
+      "minutes"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how many assists per 90 minutes does cristiano ronaldo usually get against bosnia and herzegovina",
+    "tokens": [
+      "how",
+      "many",
+      "assists",
+      "per",
+      "90",
+      "minutes",
+      "does",
+      "cristiano",
+      "ronaldo",
+      "usually",
+      "get",
+      "against",
+      "bosnia",
+      "and",
+      "herzegovina"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "last 20 matches for leo messi against vancouver",
+    "tokens": [
+      "last",
+      "20",
+      "matches",
+      "for",
+      "leo",
+      "messi",
+      "against",
+      "vancouver"
+    ],
+    "tags": [
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "matches cr7 played at away in champions league qualifiers",
+    "tokens": [
+      "matches",
+      "cr7",
+      "played",
+      "at",
+      "away",
+      "in",
+      "champions",
+      "league",
+      "qualifiers"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what has cristiano done in mls",
+    "tokens": [
+      "what",
+      "has",
+      "cristiano",
+      "done",
+      "in",
+      "mls"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what's ronaldo like against al-ittihad",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "like",
+      "against",
+      "al",
+      "ittihad"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how many minutes does leo messi have in serie a",
+    "tokens": [
+      "how",
+      "many",
+      "minutes",
+      "does",
+      "leo",
+      "messi",
+      "have",
+      "in",
+      "serie",
+      "a"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what is cristiano's hattricks in europa league in the ro16",
+    "tokens": [
+      "what",
+      "is",
+      "cristiano",
+      "'",
+      "s",
+      "hattricks",
+      "in",
+      "europa",
+      "league",
+      "in",
+      "the",
+      "ro16"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how many goals with his right foot has lionel messi scored",
+    "tokens": [
+      "how",
+      "many",
+      "goals",
+      "with",
+      "his",
+      "right",
+      "foot",
+      "has",
+      "lionel",
+      "messi",
+      "scored"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what was messi like in 2014-2015",
+    "tokens": [
+      "what",
+      "was",
+      "messi",
+      "like",
+      "in",
+      "2014",
+      "2015"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what's messi's goals per 90 minutes like in copa america",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "messi",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "90",
+      "minutes",
+      "like",
+      "in",
+      "copa",
+      "america"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "recap lionel messi's last last twenty games",
+    "tokens": [
+      "recap",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "last",
+      "twenty",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "give me cr7's last last five matches in 2016-2017",
+    "tokens": [
+      "give",
+      "me",
+      "cr7",
+      "'",
+      "s",
+      "last",
+      "last",
+      "five",
+      "matches",
+      "in",
+      "2016",
+      "2017"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "put messi against cr7 in shots",
+    "tokens": [
+      "put",
+      "messi",
+      "against",
+      "cr7",
+      "in",
+      "shots"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how did lionel messi do in the 2020-21 season",
+    "tokens": [
+      "how",
+      "did",
+      "lionel",
+      "messi",
+      "do",
+      "in",
+      "the",
+      "2020",
+      "21",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "messi vs cristiano rating in fa cup",
+    "tokens": [
+      "messi",
+      "vs",
+      "cristiano",
+      "rating",
+      "in",
+      "fa",
+      "cup"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "B-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "matches ronaldo played in international friendly at home",
+    "tokens": [
+      "matches",
+      "ronaldo",
+      "played",
+      "in",
+      "international",
+      "friendly",
+      "at",
+      "home"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what kind of season did cr7 have in 2002-03",
+    "tokens": [
+      "what",
+      "kind",
+      "of",
+      "season",
+      "did",
+      "cr7",
+      "have",
+      "in",
+      "2002",
+      "03"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "compare cristiano and lionel messi in the 14-15 season",
+    "tokens": [
+      "compare",
+      "cristiano",
+      "and",
+      "lionel",
+      "messi",
+      "in",
+      "the",
+      "14",
+      "15",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "recent form for cristiano, last 20 matches",
+    "tokens": [
+      "recent",
+      "form",
+      "for",
+      "cristiano",
+      "last",
+      "20",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how does leo compare to ronaldo",
+    "tokens": [
+      "how",
+      "does",
+      "leo",
+      "compare",
+      "to",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how was leo's 2004-05 season",
+    "tokens": [
+      "how",
+      "was",
+      "leo",
+      "'",
+      "s",
+      "2004",
+      "05",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "list every match lionel messi played in the play off",
+    "tokens": [
+      "list",
+      "every",
+      "match",
+      "lionel",
+      "messi",
+      "played",
+      "in",
+      "the",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "leo's 02-03 matches",
+    "tokens": [
+      "leo",
+      "'",
+      "s",
+      "02",
+      "03",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "compare leo messi and cristiano ronaldo in the 14-15 season",
+    "tokens": [
+      "compare",
+      "leo",
+      "messi",
+      "and",
+      "cristiano",
+      "ronaldo",
+      "in",
+      "the",
+      "14",
+      "15",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "cr7 or leo, who's better at goals with his right foot",
+    "tokens": [
+      "cr7",
+      "or",
+      "leo",
+      "who",
+      "'",
+      "s",
+      "better",
+      "at",
+      "goals",
+      "with",
+      "his",
+      "right",
+      "foot"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "compare ronaldo and leo in the 2016-17 season",
+    "tokens": [
+      "compare",
+      "ronaldo",
+      "and",
+      "leo",
+      "in",
+      "the",
+      "2016",
+      "17",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "give me the last last ten matches cristiano ronaldo played",
+    "tokens": [
+      "give",
+      "me",
+      "the",
+      "last",
+      "last",
+      "ten",
+      "matches",
+      "cristiano",
+      "ronaldo",
+      "played"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what's ronaldo like against santa clara",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "like",
+      "against",
+      "santa",
+      "clara"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what about cr7",
+    "tokens": [
+      "what",
+      "about",
+      "cr7"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what's messi's appearances in the last 16",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "messi",
+      "'",
+      "s",
+      "appearances",
+      "in",
+      "the",
+      "last",
+      "16"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how many goals per 90 minutes does lionel messi have in the ligue 1 third place playoff",
+    "tokens": [
+      "how",
+      "many",
+      "goals",
+      "per",
+      "90",
+      "minutes",
+      "does",
+      "lionel",
+      "messi",
+      "have",
+      "in",
+      "the",
+      "ligue",
+      "1",
+      "third",
+      "place",
+      "playoff"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "lionel messi's performance in copa del rey",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "performance",
+      "in",
+      "copa",
+      "del",
+      "rey"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "can you show leo's matches in 2014-2015",
+    "tokens": [
+      "can",
+      "you",
+      "show",
+      "leo",
+      "'",
+      "s",
+      "matches",
+      "in",
+      "2014",
+      "2015"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "give me cristiano ronaldo's last 3 matches in 08-09",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "last",
+      "3",
+      "matches",
+      "in",
+      "08",
+      "09"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how many shots in total for messi",
+    "tokens": [
+      "how",
+      "many",
+      "shots",
+      "in",
+      "total",
+      "for",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what did leo do in 2002-03",
+    "tokens": [
+      "what",
+      "did",
+      "leo",
+      "do",
+      "in",
+      "2002",
+      "03"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "who has more losses, lionel messi or ronaldo",
+    "tokens": [
+      "who",
+      "has",
+      "more",
+      "losses",
+      "lionel",
+      "messi",
+      "or",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what are messi's last last three results",
+    "tokens": [
+      "what",
+      "are",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "last",
+      "three",
+      "results"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "and messi",
+    "tokens": [
+      "and",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me messi's last 5 matches in 2006-07",
+    "tokens": [
+      "give",
+      "me",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "5",
+      "matches",
+      "in",
+      "2006",
+      "07"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how did lionel messi do in his last 10 matches",
+    "tokens": [
+      "how",
+      "did",
+      "lionel",
+      "messi",
+      "do",
+      "in",
+      "his",
+      "last",
+      "10",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "how good is lionel messi's successful dribbles",
+    "tokens": [
+      "how",
+      "good",
+      "is",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "successful",
+      "dribbles"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show leo's serie a final stats",
+    "tokens": [
+      "show",
+      "leo",
+      "'",
+      "s",
+      "serie",
+      "a",
+      "final",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what happened in cr7's last last three matches",
+    "tokens": [
+      "what",
+      "happened",
+      "in",
+      "cr7",
+      "'",
+      "s",
+      "last",
+      "last",
+      "three",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what about goals per match against england",
+    "tokens": [
+      "what",
+      "about",
+      "goals",
+      "per",
+      "match",
+      "against",
+      "england"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "i want to know messi's minutes",
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "know",
+      "messi",
+      "'",
+      "s",
+      "minutes"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "cristiano's 2016-17 stats",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "2016",
+      "17",
+      "stats"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "lionel messi's record in the wcq",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "record",
+      "in",
+      "the",
+      "wcq"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "cr7's history against man city",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "history",
+      "against",
+      "man",
+      "city"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "pull leo messi's matches from 2026-2027",
+    "tokens": [
+      "pull",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "2026",
+      "2027"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what's leo messi's copa america key passes",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "copa",
+      "america",
+      "key",
+      "passes"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "put cristiano ronaldo and messi side by side in shots on target percentage",
+    "tokens": [
+      "put",
+      "cristiano",
+      "ronaldo",
+      "and",
+      "messi",
+      "side",
+      "by",
+      "side",
+      "in",
+      "shots",
+      "on",
+      "target",
+      "percentage"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "list every match cristiano played in the sf",
+    "tokens": [
+      "list",
+      "every",
+      "match",
+      "cristiano",
+      "played",
+      "in",
+      "the",
+      "sf"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what games did messi play in laliga in 10-11",
+    "tokens": [
+      "what",
+      "games",
+      "did",
+      "messi",
+      "play",
+      "in",
+      "laliga",
+      "in",
+      "10",
+      "11"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what's leo messi's copa america total assists",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "copa",
+      "america",
+      "total",
+      "assists"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "cr7's last last three games in wcq",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "last",
+      "last",
+      "three",
+      "games",
+      "in",
+      "wcq"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "leo versus cristiano ronaldo head to head",
+    "tokens": [
+      "leo",
+      "versus",
+      "cristiano",
+      "ronaldo",
+      "head",
+      "to",
+      "head"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "who's the better goals outside the box scorer, leo or cristiano",
+    "tokens": [
+      "who",
+      "'",
+      "s",
+      "the",
+      "better",
+      "goals",
+      "outside",
+      "the",
+      "box",
+      "scorer",
+      "leo",
+      "or",
+      "cristiano"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "tell me leo messi's goals per game",
+    "tokens": [
+      "tell",
+      "me",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "game"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show every match messi played against spurs",
+    "tokens": [
+      "show",
+      "every",
+      "match",
+      "messi",
+      "played",
+      "against",
+      "spurs"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what about his goals inside the box",
+    "tokens": [
+      "what",
+      "about",
+      "his",
+      "goals",
+      "inside",
+      "the",
+      "box"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me the last 5 matches cr7 played",
+    "tokens": [
+      "give",
+      "me",
+      "the",
+      "last",
+      "5",
+      "matches",
+      "cr7",
+      "played"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "B-PLAYER",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "lionel messi's 2024-2025 stats",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "2024",
+      "2025",
+      "stats"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "give me the last 20 matches leo played",
+    "tokens": [
+      "give",
+      "me",
+      "the",
+      "last",
+      "20",
+      "matches",
+      "leo",
+      "played"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "B-PLAYER",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what happened in leo messi's last last three matches",
+    "tokens": [
+      "what",
+      "happened",
+      "in",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "last",
+      "three",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "show cristiano ronaldo's games against crotone in la liga",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "games",
+      "against",
+      "crotone",
+      "in",
+      "la",
+      "liga"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "how many draws does ronaldo usually get against leiria",
+    "tokens": [
+      "how",
+      "many",
+      "draws",
+      "does",
+      "ronaldo",
+      "usually",
+      "get",
+      "against",
+      "leiria"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me leo's goals outside the box count",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "goals",
+      "outside",
+      "the",
+      "box",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how was ronaldo's 2012-2013 season",
+    "tokens": [
+      "how",
+      "was",
+      "ronaldo",
+      "'",
+      "s",
+      "2012",
+      "2013",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how many minutes played does cristiano have against al-najma",
+    "tokens": [
+      "how",
+      "many",
+      "minutes",
+      "played",
+      "does",
+      "cristiano",
+      "have",
+      "against",
+      "al",
+      "najma"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what are messi's last 20 results",
+    "tokens": [
+      "what",
+      "are",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "20",
+      "results"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "messi's laliga shots on target percentage",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "laliga",
+      "shots",
+      "on",
+      "target",
+      "percentage"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "cristiano's history against legia warsaw",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "history",
+      "against",
+      "legia",
+      "warsaw"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "compare messi to cr7",
+    "tokens": [
+      "compare",
+      "messi",
+      "to",
+      "cr7"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "cristiano ronaldo's 2020-21 matches",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "2020",
+      "21",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what's ronaldo's missed penalties count",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "'",
+      "s",
+      "missed",
+      "penalties",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how productive was leo messi in 2008-09",
+    "tokens": [
+      "how",
+      "productive",
+      "was",
+      "leo",
+      "messi",
+      "in",
+      "2008",
+      "09"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "last 5 games cristiano played in the quarterfinal",
+    "tokens": [
+      "last",
+      "5",
+      "games",
+      "cristiano",
+      "played",
+      "in",
+      "the",
+      "quarterfinal"
+    ],
+    "tags": [
+      "O",
+      "B-COUNT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "ronaldo's history against santos",
+    "tokens": [
+      "ronaldo",
+      "'",
+      "s",
+      "history",
+      "against",
+      "santos"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "show me leo messi versus ronaldo",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "messi",
+      "versus",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "leo messi compared to cristiano in supercopa de espana",
+    "tokens": [
+      "leo",
+      "messi",
+      "compared",
+      "to",
+      "cristiano",
+      "in",
+      "supercopa",
+      "de",
+      "espana"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "cr7 has how many goals per 90 minutes",
+    "tokens": [
+      "cr7",
+      "has",
+      "how",
+      "many",
+      "goals",
+      "per",
+      "90",
+      "minutes"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what are messi's last last twenty results",
+    "tokens": [
+      "what",
+      "are",
+      "messi",
+      "'",
+      "s",
+      "last",
+      "last",
+      "twenty",
+      "results"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what's the shots on target number for cr7 in the qf",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "the",
+      "shots",
+      "on",
+      "target",
+      "number",
+      "for",
+      "cr7",
+      "in",
+      "the",
+      "qf"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "which matches did cristiano ronaldo play against atlante f.c.",
+    "tokens": [
+      "which",
+      "matches",
+      "did",
+      "cristiano",
+      "ronaldo",
+      "play",
+      "against",
+      "atlante",
+      "f",
+      "c"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "messi's euros stats against inter",
+    "tokens": [
+      "messi",
+      "'",
+      "s",
+      "euros",
+      "stats",
+      "against",
+      "inter"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how did cr7 do in the 16-17 season",
+    "tokens": [
+      "how",
+      "did",
+      "cr7",
+      "do",
+      "in",
+      "the",
+      "16",
+      "17",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "cristiano ronaldo's record in the ucl",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "record",
+      "in",
+      "the",
+      "ucl"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "can you show cristiano ronaldo's matches in 2024-25",
+    "tokens": [
+      "can",
+      "you",
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "matches",
+      "in",
+      "2024",
+      "25"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what happened in cr7's last last twenty matches",
+    "tokens": [
+      "what",
+      "happened",
+      "in",
+      "cr7",
+      "'",
+      "s",
+      "last",
+      "last",
+      "twenty",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "I-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "cristiano ronaldo matches in the third-place play-off",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "matches",
+      "in",
+      "the",
+      "third",
+      "place",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "cristiano's laliga free kick goals",
+    "tokens": [
+      "cristiano",
+      "'",
+      "s",
+      "laliga",
+      "free",
+      "kick",
+      "goals"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "show cristiano ronaldo's serie a third-place play-off stats",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "serie",
+      "a",
+      "third",
+      "place",
+      "play",
+      "off",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND",
+      "I-ROUND",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what's ronaldo's dribbles like in cl",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "'",
+      "s",
+      "dribbles",
+      "like",
+      "in",
+      "cl"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "lionel messi vs cr7 goals per 90 in fa cup",
+    "tokens": [
+      "lionel",
+      "messi",
+      "vs",
+      "cr7",
+      "goals",
+      "per",
+      "90",
+      "in",
+      "fa",
+      "cup"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "cristiano ronaldo has how many headed goals",
+    "tokens": [
+      "cristiano",
+      "ronaldo",
+      "has",
+      "how",
+      "many",
+      "headed",
+      "goals"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "matches cristiano played in world cup at home",
+    "tokens": [
+      "matches",
+      "cristiano",
+      "played",
+      "in",
+      "world",
+      "cup",
+      "at",
+      "home"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "can you list lionel messi's matches against man utd",
+    "tokens": [
+      "can",
+      "you",
+      "list",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "man",
+      "utd"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "give me a summary of ronaldo's 2010-11",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "ronaldo",
+      "'",
+      "s",
+      "2010",
+      "11"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how many header goals in international friendly for ronaldo",
+    "tokens": [
+      "how",
+      "many",
+      "header",
+      "goals",
+      "in",
+      "international",
+      "friendly",
+      "for",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how many goals inside the box does ronaldo have in wcq",
+    "tokens": [
+      "how",
+      "many",
+      "goals",
+      "inside",
+      "the",
+      "box",
+      "does",
+      "ronaldo",
+      "have",
+      "in",
+      "wcq"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "pull cristiano ronaldo's matches from 2016-17",
+    "tokens": [
+      "pull",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "matches",
+      "from",
+      "2016",
+      "17"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what's ronaldo's wins count",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "ronaldo",
+      "'",
+      "s",
+      "wins",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me the last 3 matches cr7 played",
+    "tokens": [
+      "give",
+      "me",
+      "the",
+      "last",
+      "3",
+      "matches",
+      "cr7",
+      "played"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "B-PLAYER",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "what was messi's penalties during 2024-2025",
+    "tokens": [
+      "what",
+      "was",
+      "messi",
+      "'",
+      "s",
+      "penalties",
+      "during",
+      "2024",
+      "2025"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "show lionel messi's matches",
+    "tokens": [
+      "show",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "and leo messi",
+    "tokens": [
+      "and",
+      "leo",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show leo's free kick goals vs kashima antlers",
+    "tokens": [
+      "show",
+      "leo",
+      "'",
+      "s",
+      "free",
+      "kick",
+      "goals",
+      "vs",
+      "kashima",
+      "antlers"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "yo how many assists does cristiano ronaldo have",
+    "tokens": [
+      "yo",
+      "how",
+      "many",
+      "assists",
+      "does",
+      "cristiano",
+      "ronaldo",
+      "have"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "and messi",
+    "tokens": [
+      "and",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "leo messi in the laliga, how's he done",
+    "tokens": [
+      "leo",
+      "messi",
+      "in",
+      "the",
+      "laliga",
+      "how",
+      "'",
+      "s",
+      "he",
+      "done"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "leo messi's inside the box goals in the uefa nations league",
+    "tokens": [
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "inside",
+      "the",
+      "box",
+      "goals",
+      "in",
+      "the",
+      "uefa",
+      "nations",
+      "league"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "give me leo's record vs santa clara",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "record",
+      "vs",
+      "santa",
+      "clara"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "give me cristiano ronaldo's assists in the 2012-13 season",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "assists",
+      "in",
+      "the",
+      "2012",
+      "13",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how does leo messi perform against manu",
+    "tokens": [
+      "how",
+      "does",
+      "leo",
+      "messi",
+      "perform",
+      "against",
+      "manu"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "show me ronaldo's last 3 matches against alaves",
+    "tokens": [
+      "show",
+      "me",
+      "ronaldo",
+      "'",
+      "s",
+      "last",
+      "3",
+      "matches",
+      "against",
+      "alaves"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "tell me ronaldo's goals per match",
+    "tokens": [
+      "tell",
+      "me",
+      "ronaldo",
+      "'",
+      "s",
+      "goals",
+      "per",
+      "match"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me leo's match list for la liga",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "match",
+      "list",
+      "for",
+      "la",
+      "liga"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "cr7's coppa italia stats against algeria",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "coppa",
+      "italia",
+      "stats",
+      "against",
+      "algeria"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how did cristiano and messi compare in 08-09",
+    "tokens": [
+      "how",
+      "did",
+      "cristiano",
+      "and",
+      "messi",
+      "compare",
+      "in",
+      "08",
+      "09"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "compare ronaldo and lionel messi key passes",
+    "tokens": [
+      "compare",
+      "ronaldo",
+      "and",
+      "lionel",
+      "messi",
+      "key",
+      "passes"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what about cristiano ronaldo instead",
+    "tokens": [
+      "what",
+      "about",
+      "cristiano",
+      "ronaldo",
+      "instead"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how good is messi's matches",
+    "tokens": [
+      "how",
+      "good",
+      "is",
+      "messi",
+      "'",
+      "s",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "cr7's most recent 20 matches",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "most",
+      "recent",
+      "20",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "give me messi vs cristiano ronaldo in 18-19",
+    "tokens": [
+      "give",
+      "me",
+      "messi",
+      "vs",
+      "cristiano",
+      "ronaldo",
+      "in",
+      "18",
+      "19"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "show cristiano ronaldo's numbers for 2018-19",
+    "tokens": [
+      "show",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "numbers",
+      "for",
+      "2018",
+      "19"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "messi assists per 90 in uefa nations league",
+    "tokens": [
+      "messi",
+      "assists",
+      "per",
+      "90",
+      "in",
+      "uefa",
+      "nations",
+      "league"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show me cristiano's matches against granada",
+    "tokens": [
+      "show",
+      "me",
+      "cristiano",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "granada"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "compare lionel messi's rating with cr7's",
+    "tokens": [
+      "compare",
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "rating",
+      "with",
+      "cr7",
+      "'",
+      "s"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how did ronaldo and leo compare in 2002-03",
+    "tokens": [
+      "how",
+      "did",
+      "ronaldo",
+      "and",
+      "leo",
+      "compare",
+      "in",
+      "2002",
+      "03"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "give me cristiano's all assists in the 16-17 season",
+    "tokens": [
+      "give",
+      "me",
+      "cristiano",
+      "'",
+      "s",
+      "all",
+      "assists",
+      "in",
+      "the",
+      "16",
+      "17",
+      "season"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "what games did cristiano ronaldo play in premier league in 2024-25",
+    "tokens": [
+      "what",
+      "games",
+      "did",
+      "cristiano",
+      "ronaldo",
+      "play",
+      "in",
+      "premier",
+      "league",
+      "in",
+      "2024",
+      "25"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "recap leo's 04-05 campaign",
+    "tokens": [
+      "recap",
+      "leo",
+      "'",
+      "s",
+      "04",
+      "05",
+      "campaign"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "how was cristiano in the 26-27 campaign",
+    "tokens": [
+      "how",
+      "was",
+      "cristiano",
+      "in",
+      "the",
+      "26",
+      "27",
+      "campaign"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "yo how many free kick goals does leo messi have",
+    "tokens": [
+      "yo",
+      "how",
+      "many",
+      "free",
+      "kick",
+      "goals",
+      "does",
+      "leo",
+      "messi",
+      "have"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how about lionel messi",
+    "tokens": [
+      "how",
+      "about",
+      "lionel",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show cr7's dribbles vs al-hazem",
+    "tokens": [
+      "show",
+      "cr7",
+      "'",
+      "s",
+      "dribbles",
+      "vs",
+      "al",
+      "hazem"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how does lionel messi perform against atlante f.c.",
+    "tokens": [
+      "how",
+      "does",
+      "lionel",
+      "messi",
+      "perform",
+      "against",
+      "atlante",
+      "f",
+      "c"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "how many expected assists in total for lionel messi",
+    "tokens": [
+      "how",
+      "many",
+      "expected",
+      "assists",
+      "in",
+      "total",
+      "for",
+      "lionel",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "list every match cristiano ronaldo played in the sf",
+    "tokens": [
+      "list",
+      "every",
+      "match",
+      "cristiano",
+      "ronaldo",
+      "played",
+      "in",
+      "the",
+      "sf"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what's lionel messi done in the ligue 1 third place playoff",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "lionel",
+      "messi",
+      "done",
+      "in",
+      "the",
+      "ligue",
+      "1",
+      "third",
+      "place",
+      "playoff"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what's cristiano like against athletic club",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "cristiano",
+      "like",
+      "against",
+      "athletic",
+      "club"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "can you show leo messi's stats against uzbekistan",
+    "tokens": [
+      "can",
+      "you",
+      "show",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "stats",
+      "against",
+      "uzbekistan"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "what's cr7's successful dribbles count",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "cr7",
+      "'",
+      "s",
+      "successful",
+      "dribbles",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "give me leo's rating count",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "'",
+      "s",
+      "rating",
+      "count"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show every match cristiano played against man united",
+    "tokens": [
+      "show",
+      "every",
+      "match",
+      "cristiano",
+      "played",
+      "against",
+      "man",
+      "united"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "what were cristiano ronaldo's last 10 games",
+    "tokens": [
+      "what",
+      "were",
+      "cristiano",
+      "ronaldo",
+      "'",
+      "s",
+      "last",
+      "10",
+      "games"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "messi average rating total",
+    "tokens": [
+      "messi",
+      "average",
+      "rating",
+      "total"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "B-STAT",
+      "I-STAT",
+      "O"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "how about assists per 90",
+    "tokens": [
+      "how",
+      "about",
+      "assists",
+      "per",
+      "90"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show me leo messi versus cristiano ronaldo",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "messi",
+      "versus",
+      "cristiano",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "how many hat tricks does leo messi have in premier league",
+    "tokens": [
+      "how",
+      "many",
+      "hat",
+      "tricks",
+      "does",
+      "leo",
+      "messi",
+      "have",
+      "in",
+      "premier",
+      "league"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "leo's penalties versus man united in the round of 32",
+    "tokens": [
+      "leo",
+      "'",
+      "s",
+      "penalties",
+      "versus",
+      "man",
+      "united",
+      "in",
+      "the",
+      "round",
+      "of",
+      "32"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "show messi's acl group stage stats",
+    "tokens": [
+      "show",
+      "messi",
+      "'",
+      "s",
+      "acl",
+      "group",
+      "stage",
+      "stats"
+    ],
+    "tags": [
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "B-ROUND",
+      "I-ROUND",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "cr7's 14-15 matches",
+    "tokens": [
+      "cr7",
+      "'",
+      "s",
+      "14",
+      "15",
+      "matches"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON",
+      "O"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "lionel messi's laliga playoff record",
+    "tokens": [
+      "lionel",
+      "messi",
+      "'",
+      "s",
+      "laliga",
+      "playoff",
+      "record"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "B-ROUND",
+      "O"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "how many free kick goals in total for leo messi",
+    "tokens": [
+      "how",
+      "many",
+      "free",
+      "kick",
+      "goals",
+      "in",
+      "total",
+      "for",
+      "leo",
+      "messi"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "leo's euros record against clermont foot",
+    "tokens": [
+      "leo",
+      "'",
+      "s",
+      "euros",
+      "record",
+      "against",
+      "clermont",
+      "foot"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-COMPETITION",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "cr7 matches in the third-place play-off",
+    "tokens": [
+      "cr7",
+      "matches",
+      "in",
+      "the",
+      "third",
+      "place",
+      "play",
+      "off"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "B-ROUND",
+      "I-ROUND",
+      "I-ROUND",
+      "I-ROUND"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "give me a summary of cr7's 2014-15",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "cr7",
+      "'",
+      "s",
+      "2014",
+      "15"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "give me a summary of cristiano ronaldo in epl",
+    "tokens": [
+      "give",
+      "me",
+      "a",
+      "summary",
+      "of",
+      "cristiano",
+      "ronaldo",
+      "in",
+      "epl"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_COMPETITION_STATS"
+  },
+  {
+    "text": "what about in mls",
+    "tokens": [
+      "what",
+      "about",
+      "in",
+      "mls"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-COMPETITION"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "recent form for cristiano, last 10 matches",
+    "tokens": [
+      "recent",
+      "form",
+      "for",
+      "cristiano",
+      "last",
+      "10",
+      "matches"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-COUNT",
+      "O"
+    ],
+    "intent": "GET_LAST_MATCHES"
+  },
+  {
+    "text": "who's better, ronaldo or leo",
+    "tokens": [
+      "who",
+      "'",
+      "s",
+      "better",
+      "ronaldo",
+      "or",
+      "leo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "B-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what about his header goals",
+    "tokens": [
+      "what",
+      "about",
+      "his",
+      "header",
+      "goals"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT"
+    ],
+    "intent": "GET_STAT"
+  },
+  {
+    "text": "what's cr7's record against bayern in leagues cup",
+    "tokens": [
+      "what",
+      "'",
+      "s",
+      "cr7",
+      "'",
+      "s",
+      "record",
+      "against",
+      "bayern",
+      "in",
+      "leagues",
+      "cup"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "O",
+      "B-COMPETITION",
+      "I-COMPETITION"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "show me leo messi versus cristiano ronaldo",
+    "tokens": [
+      "show",
+      "me",
+      "leo",
+      "messi",
+      "versus",
+      "cristiano",
+      "ronaldo"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER"
+    ],
+    "intent": "COMPARE_PLAYERS"
+  },
+  {
+    "text": "what was ronaldo's outside the box goals during 2018-2019",
+    "tokens": [
+      "what",
+      "was",
+      "ronaldo",
+      "'",
+      "s",
+      "outside",
+      "the",
+      "box",
+      "goals",
+      "during",
+      "2018",
+      "2019"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "O",
+      "O",
+      "B-STAT",
+      "I-STAT",
+      "I-STAT",
+      "I-STAT",
+      "O",
+      "B-SEASON",
+      "I-SEASON"
+    ],
+    "intent": "GET_SEASON_STATS"
+  },
+  {
+    "text": "give me leo messi's record vs poland",
+    "tokens": [
+      "give",
+      "me",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "record",
+      "vs",
+      "poland"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  },
+  {
+    "text": "can you list leo messi's matches against kashima antlers",
+    "tokens": [
+      "can",
+      "you",
+      "list",
+      "leo",
+      "messi",
+      "'",
+      "s",
+      "matches",
+      "against",
+      "kashima",
+      "antlers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PLAYER",
+      "I-PLAYER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT"
+    ],
+    "intent": "GET_MATCHES"
+  },
+  {
+    "text": "cr7 against bosnia and herzegovina, what's the record",
+    "tokens": [
+      "cr7",
+      "against",
+      "bosnia",
+      "and",
+      "herzegovina",
+      "what",
+      "'",
+      "s",
+      "the",
+      "record"
+    ],
+    "tags": [
+      "B-PLAYER",
+      "O",
+      "B-OPPONENT",
+      "I-OPPONENT",
+      "I-OPPONENT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "GET_OPPONENT_STATS"
+  }
+]

@@ -44,101 +44,48 @@
       "World Cup Qualifier"
     ],
     "aliases": {
-      "champions league": "Champions League",
       "ucl": "Champions League",
-      "the champions league": "Champions League",
+      "cl": "Champions League",
+      "champions league": "Champions League",
       "afc champions league": "AFC Champions League",
-      "afc champions league 2": "AFC Champions League 2",
-      "champions league qualifying": "Champions League Qualifying",
+      "acl": "AFC Champions League",
+      "cl qualifying": "Champions League Qualifying",
       "champions league qualifiers": "Champions League Qualifying",
-
       "la liga": "La Liga",
       "laliga": "La Liga",
-      "spanish league": "La Liga",
-
+      "serie a": "Serie A",
       "premier league": "Premier League",
       "epl": "Premier League",
-      "english league": "Premier League",
-
-      "serie a": "Serie A",
-      "italian league": "Serie A",
-
       "ligue 1": "Ligue 1",
-      "french league": "Ligue 1",
-
-      "primeira liga": "Primeira Liga",
-      "portuguese league": "Primeira Liga",
-
-      "mls": "MLS",
-      "major league soccer": "MLS",
-      "mls cup": "MLS Cup",
-
-      "saudi pro league": "Saudi Pro League",
-      "saudi league": "Saudi Pro League",
-      "saudi king cup": "Saudi King Cup",
-      "saudi super cup": "Saudi Super Cup",
-
       "copa del rey": "Copa del Rey",
       "coppa italia": "Coppa Italia",
-      "coupe de france": "Coupe de France",
       "fa cup": "FA Cup",
-      "league cup": "League Cup",
-      "efl cup": "League Cup",
-      "carabao cup": "League Cup",
-      "leagues cup": "Leagues Cup",
-      "us open cup": "US Open Cup",
-      "taca de portugal": "Taça de Portugal",
-      "taça de portugal": "Taça de Portugal",
-      "portuguese cup": "Taça de Portugal",
-
-      "world cup": "World Cup",
-      "the world cup": "World Cup",
-      "fifa world cup": "World Cup",
-      "world cup qualifier": "World Cup Qualifier",
-      "world cup qualifiers": "World Cup Qualifier",
-      "world cup qualifying": "World Cup Qualifier",
-      "wcq": "World Cup Qualifier",
-
-      "euros": "UEFA European Championships",
-      "european championship": "UEFA European Championships",
-      "european championships": "UEFA European Championships",
-      "euros qualifier": "Euros Qualifier",
-      "euros qualifiers": "Euros Qualifier",
-      "euro qualifying": "Euros Qualifier",
-
-      "copa america": "Copa America",
-      "confederations cup": "Confederations Cup",
-      "finalissima": "Finalissima",
-      "concacaf champions cup": "CONCACAF Champions Cup",
-      "arab club champions cup": "Arab Club Champions Cup",
-
-      "club world cup": "Club World Cup",
-      "fifa club world cup": "Club World Cup",
-
       "europa league": "Europa League",
-      "uefa cup": "UEFA Cup",
-      "uefa super cup": "UEFA Super Cup",
-      "uefa nations league": "UEFA Nations League",
+      "uel": "Europa League",
+      "world cup": "World Cup",
+      "wc": "World Cup",
+      "world cup qualifier": "World Cup Qualifier",
+      "wc qualifiers": "World Cup Qualifier",
+      "wcq": "World Cup Qualifier",
+      "copa america": "Copa America",
+      "euros": "UEFA European Championships",
+      "euro": "UEFA European Championships",
+      "euros qualifier": "Euros Qualifier",
       "nations league": "UEFA Nations League",
-
+      "uefa nations league": "UEFA Nations League",
+      "club world cup": "Club World Cup",
+      "cwc": "Club World Cup",
+      "mls": "MLS",
+      "mls cup": "MLS Cup",
+      "leagues cup": "Leagues Cup",
+      "saudi pro league": "Saudi Pro League",
       "supercopa": "Supercopa de Espana",
       "supercopa de espana": "Supercopa de Espana",
-      "spanish super cup": "Supercopa de Espana",
-      "supercoppa italiana": "Supercoppa Italiana",
-      "italian super cup": "Supercoppa Italiana",
-      "fa community shield": "FA Community Shield",
-      "community shield": "FA Community Shield",
-      "trophee des champions": "Trophée des Champions",
-      "trophée des champions": "Trophée des Champions",
-      "french super cup": "Trophée des Champions",
-
+      "confederations cup": "Confederations Cup",
       "international friendly": "International Friendly",
-      "friendly": "International Friendly",
-      "friendlies": "International Friendly"
-    },
-    "notes": "Resolve via this alias table only \u2014 do NOT use substring/fuzzy containment matching on competition names. 'Champions League' is a substring of 'AFC Champions League', 'AFC Champions League 2', and 'Champions League Qualifying'; 'World Cup' is a substring of 'World Cup Qualifier'. Naive contains-matching will silently pull in the wrong competition. If a user explicitly wants AFC Champions League, qualifiers, etc., they should name it explicitly \u2014 the AI layer should map that phrasing to the specific canonical value, not fall back to fuzzy matching."
+      "friendly": "International Friendly"
+    }
   },
-
   "rounds": {
     "canonical": [
       "Final",
@@ -154,33 +101,25 @@
     ],
     "aliases": {
       "final": "Final",
-      "the final": "Final",
       "group stage": "Group Stage",
       "groups": "Group Stage",
-      "group phase": "Group Stage",
       "playoff": "Play-off",
       "play off": "Play-off",
-      "quarter final": "Quarter-final",
       "quarterfinal": "Quarter-final",
+      "quarter final": "Quarter-final",
       "qf": "Quarter-final",
-      "quarters": "Quarter-final",
+      "semifinal": "Semi-final",
+      "semi final": "Semi-final",
+      "sf": "Semi-final",
       "round of 16": "Round of 16",
-      "r16": "Round of 16",
+      "ro16": "Round of 16",
       "last 16": "Round of 16",
       "round of 32": "Round of 32",
-      "r32": "Round of 32",
+      "ro32": "Round of 32",
       "round of 64": "Round of 64",
-      "r64": "Round of 64",
       "round of 96": "Round of 96",
-      "r96": "Round of 96",
-      "semi final": "Semi-final",
-      "semifinal": "Semi-final",
-      "sf": "Semi-final",
-      "semis": "Semi-final",
       "third place playoff": "Third-place Play-off",
-      "3rd place playoff": "Third-place Play-off",
-      "third place play-off": "Third-place Play-off"
-    },
-    "notes": "~67% of records have round = null (league matches don't have rounds). GET_STAT etc. should only apply a round filter when explicitly requested \u2014 filtering by round should never silently exclude league-competition records that have no round value unless the user's query implies knockout/tournament context."
+      "third-place play-off": "Third-place Play-off"
+    }
   }
 }

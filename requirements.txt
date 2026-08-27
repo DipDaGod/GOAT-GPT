@@ -1,5 +1,0 @@
-requests>=2.31
-pytest>=8.0
-
-# added in later stages:
-# torch>=2.2          # Stage 5: intent classifier
